@@ -1,9 +1,9 @@
 # Presentation Notes — 2026-12-12
 
 ## Slide 1: Executive Summary & Milestone Achievement
-- **Milestone**: Delivered **Form 36 — AIIMS Visit: Monitoring Sheet - Input 1** (`37e59734-e4ff-4fc9-b69c-5d9c79239096`).
-- **Key Achievement**: Unified read-only patient chart identifiers (`Name`, `Age`, `IVF No.`) with cycle monitoring inputs (`Date`, `Attempt`, `Factor`, `IVF/ICSI`) in a single Carbon `ObservationCard`.
-- **Deployment**: Hot-deployed to OpenMRS 3.x SPA (`v1.0.107`) with zero downtime.
+- **Milestone**: Delivered **Form 36 — Monitoring Sheet - Input 1** (`37e59734-...-9096`) and **Form 37 — Monitoring Sheet - Input 2** (`37e59734-...-9097`).
+- **Key Achievement**: Unified read-only patient chart identifiers (`Name`, `Age`, `IVF No.`) with cycle monitoring inputs (`Date`, `Attempt`, `Factor`, `IVF/ICSI`) in Input 1, and baseline clinical readiness (`LMP`, `OCP`, `BMI`, `Medical Illness`, `TB`, `INDN`, `AGONIST/ANTAGONIST`, `Consent`, `PAC`) in Input 2.
+- **Deployment**: Hot-deployed to OpenMRS 3.x SPA (`v1.0.108`) with zero downtime.
 
 ---
 
@@ -30,9 +30,9 @@ flowchart LR
 ---
 
 ## Slide 4: Key Platform & Verification Metrics
-- **Published Clinical Forms**: `36 / 36` validated against MariaDB & REST API
-- **Verified Concepts**: `375 / 375` active (`0` missing, `0` retired)
-- **i18n Coverage**: `646` referenced keys (`0` missing, `0` empty)
-- **Unit Test Suite**: `41` files, `110 / 110` tests passing (including `4` new tests)
-- **E2E Smoke Test**: `aiims-monitoring-sheet-input-1` passed in `4.31s`
+- **Published Clinical Forms**: `37 / 37` validated against MariaDB & REST API
+- **Verified Concepts**: `384 / 384` active (`0` missing, `0` retired)
+- **i18n Coverage**: `662` referenced keys (`0` missing, `0` empty)
+- **Unit Test Suite**: `42` files, `114 / 114` tests passing (including `8` new tests across Forms 36 & 37)
+- **E2E Smoke Tests**: `aiims-monitoring-sheet-input-1` (`4.31s`) & `aiims-monitoring-sheet-input-2` (`4.11s`) passed
 

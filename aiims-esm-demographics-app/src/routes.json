@@ -748,6 +748,26 @@
       "slot": "aiims-monitoring-sheet-input-1-dashboard-slot",
       "online": true,
       "offline": true
+    },
+    {
+      "name": "aiims-monitoring-sheet-input-2-dashboard-link",
+      "component": "aiimsMonitoringSheetInput2DashboardLink",
+      "slot": "patient-chart-dashboard-slot",
+      "order": 1,
+      "meta": {
+        "slot": "aiims-monitoring-sheet-input-2-dashboard-slot",
+        "path": "aiims-monitoring-sheet-input-2",
+        "title": "Monitoring Sheet - Input 2"
+      },
+      "online": true,
+      "offline": true
+    },
+    {
+      "name": "aiims-monitoring-sheet-input-2-dashboard",
+      "component": "aiimsMonitoringSheetInput2Dashboard",
+      "slot": "aiims-monitoring-sheet-input-2-dashboard-slot",
+      "online": true,
+      "offline": true
     }
   ]
 }

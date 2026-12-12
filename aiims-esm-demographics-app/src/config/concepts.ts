@@ -447,6 +447,17 @@ export const CONCEPTS = {
   monitoringSheetFactor: 'c0010001-0000-0000-0000-000000000314',
   monitoringSheetIvfIcsi: 'c0010001-0000-0000-0000-000000000315',
   ivfPlusIcsi: 'c0010002-0000-0000-0000-000000001167',
+
+  // Monitoring Sheet - Input 2
+  monitoringSheetOcp: 'c0010001-0000-0000-0000-000000000316',
+  monitoringSheetMedicalIllness: 'c0010001-0000-0000-0000-000000000317',
+  monitoringSheetTb: 'c0010001-0000-0000-0000-000000000318',
+  monitoringSheetIndn: 'c0010001-0000-0000-0000-000000000319',
+  monitoringSheetAgonistAntagonist: 'c0010001-0000-0000-0000-000000000320',
+  monitoringSheetConsent: 'c0010001-0000-0000-0000-000000000321',
+  monitoringSheetPacDate: 'c0010001-0000-0000-0000-000000000322',
+  consentDone: 'c0010002-0000-0000-0000-000000001168',
+  notDone: '1118AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
 };
 
 

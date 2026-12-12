@@ -1,0 +1,172 @@
+{
+  "name": "AIIMS Visit: Monitoring Sheet - Input 2",
+  "description": "AIIMS Department of Reproductive Medicine & IVF - Monitoring Sheet Input 2",
+  "version": "1.0",
+  "published": true,
+  "retired": false,
+  "encounter": "Consultation",
+  "processor": "EncounterFormProcessor",
+  "referencedForms": [],
+  "pages": [
+    {
+      "label": "Monitoring Sheet - Input 2",
+      "sections": [
+        {
+          "label": "Monitoring Sheet - Input 2",
+          "isExpanded": true,
+          "questions": [
+            {
+              "label": "LMP (Last Menstrual Period)",
+              "type": "obs",
+              "id": "monitoring_sheet_lmp",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "date",
+                "concept": "c0010001-0000-0000-0000-000000000026"
+              }
+            },
+            {
+              "label": "OCP",
+              "type": "obs",
+              "id": "monitoring_sheet_ocp",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "c0010001-0000-0000-0000-000000000316",
+                "answers": [
+                  {
+                    "concept": "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Yes"
+                  },
+                  {
+                    "concept": "1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "No"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "BMI",
+              "type": "obs",
+              "id": "monitoring_sheet_bmi",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "c0010001-0000-0000-0000-000000000012",
+                "placeholder": "kg/m2"
+              },
+              "validators": [
+                {
+                  "type": "js_expression",
+                  "failsWhenExpression": "myValue && myValue != 0 && (Number(myValue) < 10.0 || Number(myValue) > 60.0)",
+                  "message": "BMI must be between 10.0 and 60.0 kg/m2."
+                }
+              ]
+            },
+            {
+              "label": "Medical Illness",
+              "type": "obs",
+              "id": "monitoring_sheet_medical_illness",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "c0010001-0000-0000-0000-000000000317",
+                "answers": [
+                  {
+                    "concept": "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Yes"
+                  },
+                  {
+                    "concept": "1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "No"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "TB",
+              "type": "obs",
+              "id": "monitoring_sheet_tb",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "c0010001-0000-0000-0000-000000000318",
+                "answers": [
+                  {
+                    "concept": "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Yes"
+                  },
+                  {
+                    "concept": "1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "No"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "INDN",
+              "type": "obs",
+              "id": "monitoring_sheet_indn",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "text",
+                "concept": "c0010001-0000-0000-0000-000000000319"
+              }
+            },
+            {
+              "label": "AGONIST/ANTAGONIST",
+              "type": "obs",
+              "id": "monitoring_sheet_agonist_antagonist",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "c0010001-0000-0000-0000-000000000320",
+                "answers": [
+                  {
+                    "concept": "c0010002-0000-0000-0000-000000001019",
+                    "label": "Agonist"
+                  },
+                  {
+                    "concept": "c0010002-0000-0000-0000-000000001020",
+                    "label": "Antagonist"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Consent",
+              "type": "obs",
+              "id": "monitoring_sheet_consent",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "c0010001-0000-0000-0000-000000000321",
+                "answers": [
+                  {
+                    "concept": "c0010002-0000-0000-0000-000000001168",
+                    "label": "Done"
+                  },
+                  {
+                    "concept": "1118AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not done"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "PAC (Date)",
+              "type": "obs",
+              "id": "monitoring_sheet_pac_date",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "date",
+                "concept": "c0010001-0000-0000-0000-000000000322"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

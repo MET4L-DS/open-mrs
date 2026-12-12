@@ -269,6 +269,13 @@ To maintain agility and avoid blocking clinical deployment pending terminology l
 | `c0010001-0000-0000-0000-000000000313` | Monitoring Sheet Attempt | Text | Question | Local / Monitoring Sheet | — | — | Active | Form 36: Cycle / Attempt number (free text) |
 | `c0010001-0000-0000-0000-000000000314` | Monitoring Sheet Factor | Text | Question | Local / Monitoring Sheet | — | — | Active | Form 36: Infertility factor (free text) |
 | `c0010001-0000-0000-0000-000000000315` | Monitoring Sheet IVF/ICSI | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 36: IVF, ICSI, or IVF + ICSI |
+| `c0010001-0000-0000-0000-000000000316` | Monitoring Sheet OCP | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 37: OCP (Yes/No) |
+| `c0010001-0000-0000-0000-000000000317` | Monitoring Sheet Medical Illness | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 37: Medical Illness (Yes/No) |
+| `c0010001-0000-0000-0000-000000000318` | Monitoring Sheet TB | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 37: TB (Yes/No) |
+| `c0010001-0000-0000-0000-000000000319` | Monitoring Sheet INDN | Text | Question | Local / Monitoring Sheet | — | — | Active | Form 37: INDN (free text) |
+| `c0010001-0000-0000-0000-000000000320` | Monitoring Sheet Agonist/Antagonist | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 37: Agonist / Antagonist |
+| `c0010001-0000-0000-0000-000000000321` | Monitoring Sheet Consent | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 37: Consent (Done / Not done) |
+| `c0010001-0000-0000-0000-000000000322` | Monitoring Sheet PAC Date | Date | Question | Local / Monitoring Sheet | — | — | Active | Form 37: PAC Date |
 
 ---
 
@@ -530,6 +537,7 @@ To maintain agility and avoid blocking clinical deployment pending terminology l
 | Placeholder UUID | Display Name | Target Standard | Target Code | ATHENA Verified | Status |
 |:---|:---|:---|:---:|:---:|:---:|
 | `c0010002-0000-0000-0000-000000001167` | IVF + ICSI | Local / ART | — | — | Active |
+| `c0010002-0000-0000-0000-000000001168` | Done | Local / Monitoring Sheet | — | — | Active |
 
 ---
 

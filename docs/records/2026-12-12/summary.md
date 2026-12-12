@@ -1,8 +1,8 @@
 # Daily Engineering Record & Decision Journal: 2026-12-12
 
 ## 1. Executive Summary & Daily Mission
-- **Mission Goal**: Design, model, publish, scaffold, implement, and verify **Form 36: AIIMS Visit: Monitoring Sheet - Input 1** (`monitoring-sheet-input-1`) with a Carbon Design System frontend display interface.
-- **Operational Status**: Live hot-deployed to local OpenMRS SPA (`bundle v1.0.107`, `http://localhost/openmrs/spa`), `36/36` forms published and validated, `375/375` concepts active and verified, `110/110` unit tests passing across `41` suites, E2E smoke test passing (`1/1` in `4.31s`). Git state: uncommitted working tree (`0` commits on `2026-12-12`).
+- **Mission Goal**: Design, model, publish, scaffold, implement, and verify **Form 36 (Monitoring Sheet - Input 1)** and **Form 37 (Monitoring Sheet - Input 2)** with Carbon Design System frontend display interfaces.
+- **Operational Status**: Live hot-deployed to local OpenMRS SPA (`bundle v1.0.108`, `http://localhost/openmrs/spa`), `37/37` forms published and validated, `384/384` concepts active and verified, `114/114` unit tests passing across `42` suites, E2E smoke tests passing (`4.31s` for Input 1, `4.11s` for Input 2). Git state: uncommitted working tree (`0` commits on `2026-12-12`).
 
 ---
 
@@ -12,14 +12,14 @@
   - `c0010001-0000-0000-0000-000000000313` — **Monitoring Sheet Attempt** (`Text`, `datatype_id=3`)
   - `c0010001-0000-0000-0000-000000000314` — **Monitoring Sheet Factor** (`Text`, `datatype_id=3`)
   - `c0010001-0000-0000-0000-000000000315` — **Monitoring Sheet IVF/ICSI** (`Coded`, `datatype_id=2`), linked to `c0010002-...-1007` (*In vitro Fertilisation (IVF)*), `c0010002-...-1009` (*IntraCytoplasmic Sperm Injection (ICSI)*), and new answer `c0010002-0000-0000-0000-000000001167` (*IVF + ICSI*).
-- **AMPATH Form Schema & Backend Publishing (`forms/aiims_monitoring_sheet_input_1.json`, `scripts/publish_aiims_form.py`)**:
-  - Authored single-page, single-section AMPATH JSON schema for **AIIMS Visit: Monitoring Sheet - Input 1** (`37e59734-e4ff-4fc9-b69c-5d9c79239096`).
-  - Published to OpenMRS CLOB storage and verified via `/ws/rest/v1/o3/forms/37e59734-e4ff-4fc9-b69c-5d9c79239096`.
-- **Frontend Microfrontend Module (`aiims-esm-demographics-app/src/monitoring-sheet-input-1/`)**:
-  - Scaffolded via `npm run create-form`, registering `AIIMS_MONITORING_SHEET_INPUT_1_FORM_UUID` in `src/config/form-uuids.ts`, `order: 1` entry in `src/config/form-registry.ts`, and regenerating `src/routes.json` (`75` extensions) and `src/generated-form-extensions.ts`.
-  - Implemented `monitoring-sheet-input-1.resource.ts`, `monitoring-sheet-input-1-card.component.tsx` (2-column Carbon `ObservationCard` with `ReportData` icon and `formatDate`), `monitoring-sheet-input-1-dashboard.component.tsx`, and `monitoring-sheet-input-1.test.tsx` (`4` unit tests).
+  - `c0010001-0000-0000-0000-000000000316`–`0322` (Form 37): **Monitoring Sheet OCP** (`0316`, `Yes`/`No`), **Medical Illness** (`0317`, `Yes`/`No`), **TB** (`0318`, `Yes`/`No`), **INDN** (`0319`, `Text`), **Agonist/Antagonist** (`0320`, `1019`/`1020`), **Consent** (`0321`, new `c0010002-...-1168` *Done* / `1118` *Not done*), and **PAC Date** (`0322`, `Date`); reused `0026` (**LMP**) and `0012` (**BMI**).
+- **AMPATH Form Schemas & Backend Publishing (`forms/aiims_monitoring_sheet_input_1.json`, `forms/aiims_monitoring_sheet_input_2.json`, `scripts/publish_aiims_form.py`)**:
+  - Authored and published **AIIMS Visit: Monitoring Sheet - Input 1** (`37e59734-e4ff-4fc9-b69c-5d9c79239096`) and **AIIMS Visit: Monitoring Sheet - Input 2** (`37e59734-e4ff-4fc9-b69c-5d9c79239097`).
+- **Frontend Microfrontend Modules (`src/monitoring-sheet-input-1/`, `src/monitoring-sheet-input-2/`)**:
+  - Scaffolded both modules via `npm run create-form`, registering UUIDs in `src/config/form-uuids.ts`, `order: 1` entries in `src/config/form-registry.ts`, and regenerating `src/routes.json` (`77` extensions) and `src/generated-form-extensions.ts`.
+  - Implemented `monitoring-sheet-input-1` (2-column Carbon `ObservationCard` with read-only chart `Name`, `Age`, `IVF No.` + `Date`, `Attempt`, `Factor`, `IVF/ICSI`) and `monitoring-sheet-input-2` (2-column Carbon `ObservationCard` with `LMP`, `OCP`, `BMI`, `Medical Illness`, `TB`, `INDN`, `AGONIST/ANTAGONIST`, `Consent`, `PAC`), plus `4` unit tests each.
   - Updated `src/shared/types.ts` (`PatientIdentifier`) and `src/shared/utils/patient-attributes.ts` (`getPatientIvfNumber` for `IVF Number` / `b5b8c9d0-0002-4000-8000-000000000002`, plus `birthDate` fallback in `getPatientAge`).
-  - Updated `translations/en.json` (`646` referenced keys, `0` missing via `npm run audit:i18n`).
+  - Updated `translations/en.json` (`662` referenced keys, `0` missing via `npm run audit:i18n`).
 - **Documentation & Memory Sync**:
   - Updated `PROJECT_MEMORY.md`, `docs/concept_registry.md`, `docs/records/2026-12-12/summary.md`, `docs/records/2026-12-12/presentation_notes.md`, and `docs/records/README.md`.
 
@@ -55,7 +55,10 @@
     1. `Name`, `Age`, `IVF No.` -> **Read-only from patient charts**
     2. `Attempt` -> **Free text**
     3. `Factor` -> **Free text**
-    4. `IVF/ICSI` -> **Single select**
+  - Clarified exact field behavior for Input 2 before build:
+    1. `BMI` -> **Editable** (`number`, reusing `c0010001-...-0012`)
+    2. `AGONIST/ANTAGONIST` -> **Radio** (`Agonist` / `Antagonist`)
+    3. `INDN` -> **One-line text** (`rendering: "text"`)
 - **Safety Invariants Enforced**:
   - ASCII-only hyphens in form labels (`AIIMS Visit: Monitoring Sheet - Input 1`).
   - Strict TypeScript (`noImplicitAny: true`), 100% i18n key coverage (`audit:i18n`), and `order: 1` sidebar grouping in `FORM_REGISTRY`.
@@ -66,6 +69,6 @@
 - **Key Learnings**: Combining read-only FHIR `Patient` attributes (`name`, `birthDate`, `identifier`) with encounter `obs` inside a single `ObservationCard` provides clinicians with full cycle context without redundant form typing.
 - **Value Delivered**: Form 36 (`Monitoring Sheet - Input 1`) is live in the AIIMS OpenMRS 3.x patient chart with full test, translation, and E2E smoke coverage.
 - **Talking Points for PI / Reviewers**:
-  1. Added **Form 36 (Monitoring Sheet - Input 1)** end-to-end from MariaDB concepts to live Nginx hot-deployment (`v1.0.107`).
-  2. Integrated read-only patient chart extraction (`Name`, `Age`, and `IVF Number` identifier) directly into the summary card alongside encounter inputs (`Date`, `Attempt`, `Factor`, `IVF/ICSI`), preventing duplicate data entry.
-  3. All quality gates passed: `36/36` forms validated, `375/375` concepts verified, `110/110` unit tests passing, `0` i18n gaps, and E2E headless smoke test passed in `4.31s`.
+  1. Added **Form 36 (Monitoring Sheet - Input 1)** and **Form 37 (Monitoring Sheet - Input 2)** end-to-end from MariaDB concepts to live Nginx hot-deployment (`v1.0.108`).
+  2. Integrated read-only patient chart extraction (`Name`, `Age`, `IVF Number`) in Input 1 and baseline monitoring fields (`LMP`, `OCP`, `BMI`, `Medical Illness`, `TB`, `INDN`, `AGONIST/ANTAGONIST`, `Consent`, `PAC`) in Input 2.
+  3. All quality gates passed: `37/37` forms validated, `384/384` concepts verified, `114/114` unit tests passing, `0` i18n gaps, and E2E headless smoke tests passed (`4.31s` & `4.11s`).

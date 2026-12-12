@@ -768,5 +768,22 @@
   "monitoringSheetAttempt": "Attempt",
   "monitoringSheetDate": "Date",
   "monitoringSheetFactor": "Factor",
-  "monitoringSheetIvfIcsi": "IVF/ICSI"
+  "monitoringSheetIvfIcsi": "IVF/ICSI",
+  "aiimsMonitoringSheetInput2Title": "Monitoring Sheet - Input 2",
+  "monitoringSheetInput2Details": "Monitoring Sheet - Input 2 Details",
+  "loadingMonitoringSheetInput2": "Loading Monitoring Sheet - Input 2...",
+  "noRecordedMonitoringSheetInput2Encounter": "No AIIMS Visit: Monitoring Sheet - Input 2 encounter recorded yet",
+  "noMonitoringSheetInput2Body": "No clinical intake details have been submitted for this patient yet.",
+  "noMonitoringSheetInput2Recorded": "No Monitoring Sheet - Input 2 recorded",
+  "recordMonitoringSheetInput2": "Record Monitoring Sheet - Input 2",
+  "updateMonitoringSheetInput2": "Update Monitoring Sheet - Input 2",
+  "monitoringSheetAgonistAntagonist": "AGONIST/ANTAGONIST",
+  "monitoringSheetBmi": "BMI",
+  "monitoringSheetConsent": "Consent",
+  "monitoringSheetIndn": "INDN",
+  "monitoringSheetLmp": "LMP (Last Menstrual Period)",
+  "monitoringSheetMedicalIllness": "Medical Illness",
+  "monitoringSheetOcp": "OCP",
+  "monitoringSheetPacDate": "PAC (Date)",
+  "monitoringSheetTb": "TB"
 }

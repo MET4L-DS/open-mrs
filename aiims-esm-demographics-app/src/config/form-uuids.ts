@@ -142,4 +142,8 @@ export const AIIMS_EXAMINATION_INFANT_FORM_NAME = 'AIIMS Visit: Examination Infa
 export const AIIMS_MONITORING_SHEET_INPUT_1_FORM_UUID = '37e59734-e4ff-4fc9-b69c-5d9c79239096';
 export const AIIMS_MONITORING_SHEET_INPUT_1_FORM_NAME = 'AIIMS Visit: Monitoring Sheet - Input 1';
 
+// Form UUID for AIIMS Visit: Monitoring Sheet - Input 2
+export const AIIMS_MONITORING_SHEET_INPUT_2_FORM_UUID = '37e59734-e4ff-4fc9-b69c-5d9c79239097';
+export const AIIMS_MONITORING_SHEET_INPUT_2_FORM_NAME = 'AIIMS Visit: Monitoring Sheet - Input 2';
+
 // @create-form:uuids-end

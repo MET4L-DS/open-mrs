@@ -794,6 +794,7 @@ for u, name in sperm_retrieval_procedure_additions:
     full_script.append(add_concept_sql(u, name, datatype_id=4, class_id=11))
 
 full_script.append(add_concept_sql("c0010002-0000-0000-0000-000000001167", "IVF + ICSI", datatype_id=4, class_id=11))
+full_script.append(add_concept_sql("c0010002-0000-0000-0000-000000001168", "Done", datatype_id=4, class_id=11))
 
 
 
@@ -1262,6 +1263,15 @@ full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000312", "Moni
 full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000313", "Monitoring Sheet Attempt", datatype_id=3, class_id=7))
 full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000314", "Monitoring Sheet Factor", datatype_id=3, class_id=7))
 full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000315", "Monitoring Sheet IVF/ICSI", datatype_id=2, class_id=7))
+
+# Monitoring Sheet - Input 2 Concepts (0316-0322)
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000316", "Monitoring Sheet OCP", datatype_id=2, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000317", "Monitoring Sheet Medical Illness", datatype_id=2, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000318", "Monitoring Sheet TB", datatype_id=2, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000319", "Monitoring Sheet INDN", datatype_id=3, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000320", "Monitoring Sheet Agonist/Antagonist", datatype_id=2, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000321", "Monitoring Sheet Consent", datatype_id=2, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000322", "Monitoring Sheet PAC Date", datatype_id=6, class_id=7))
 
 
 
@@ -1956,6 +1966,29 @@ full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000309", "16374
 # Monitoring Sheet - Input 1: IVF/ICSI (0315)
 for ans_uuid, _ in monitoring_sheet_ivf_icsi_answers:
     full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000315", ans_uuid))
+
+# Monitoring Sheet - Input 2: Yes/No questions (OCP 0316, Medical Illness 0317, TB 0318)
+for q_uuid in [
+    "c0010001-0000-0000-0000-000000000316",
+    "c0010001-0000-0000-0000-000000000317",
+    "c0010001-0000-0000-0000-000000000318",
+]:
+    full_script.append(add_answer_sql(q_uuid, "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"))
+    full_script.append(add_answer_sql(q_uuid, "1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"))
+
+# Monitoring Sheet - Input 2: Agonist/Antagonist (0320)
+for ans_uuid in [
+    "c0010002-0000-0000-0000-000000001019",  # Agonist
+    "c0010002-0000-0000-0000-000000001020",  # Antagonist
+]:
+    full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000320", ans_uuid))
+
+# Monitoring Sheet - Input 2: Consent (0321)
+for ans_uuid in [
+    "c0010002-0000-0000-0000-000000001168",  # Done
+    "1118AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",  # Not done
+]:
+    full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000321", ans_uuid))
 
 
 

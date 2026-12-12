@@ -91,6 +91,8 @@ import {
   AIIMS_EXAMINATION_INFANT_FORM_NAME,
     AIIMS_MONITORING_SHEET_INPUT_1_FORM_UUID,
   AIIMS_MONITORING_SHEET_INPUT_1_FORM_NAME,
+    AIIMS_MONITORING_SHEET_INPUT_2_FORM_UUID,
+  AIIMS_MONITORING_SHEET_INPUT_2_FORM_NAME,
   // @create-form:imports-end
 } from './form-uuids';
 
@@ -491,6 +493,17 @@ export const FORM_REGISTRY: FormRegistryEntry[] = [
     titleKey: 'aiimsMonitoringSheetInput1Title',
     title: 'Monitoring Sheet - Input 1',
     slot: 'aiims-monitoring-sheet-input-1-dashboard-slot',
+    icon: ReportData,
+    order: 1,
+  },
+    {
+    key: 'monitoring-sheet-input-2',
+    uuid: AIIMS_MONITORING_SHEET_INPUT_2_FORM_UUID,
+    name: AIIMS_MONITORING_SHEET_INPUT_2_FORM_NAME,
+    path: 'aiims-monitoring-sheet-input-2',
+    titleKey: 'aiimsMonitoringSheetInput2Title',
+    title: 'Monitoring Sheet - Input 2',
+    slot: 'aiims-monitoring-sheet-input-2-dashboard-slot',
     icon: ReportData,
     order: 1,
   },
