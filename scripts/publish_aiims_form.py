@@ -303,6 +303,14 @@ FORMS_TO_PUBLISH = [
         "uuid": "37e59734-e4ff-4fc9-b69c-5d9c79239097",
         "encounter_type": "dd528487-82a5-4082-9c72-ed246bd49591",  # Consultation
     },
+    {
+        "name": "AIIMS Visit: Monitoring Sheet - Input 3",
+        "version": "1.0",
+        "description": "AIIMS Reproductive Medicine & IVF Monitoring Sheet - Input 3",
+        "schema_path": "forms/aiims_monitoring_sheet_input_3.json",
+        "uuid": "37e59734-e4ff-4fc9-b69c-5d9c79239098",
+        "encounter_type": "dd528487-82a5-4082-9c72-ed246bd49591",  # Consultation
+    },
 ]
 
 

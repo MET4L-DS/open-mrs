@@ -22,7 +22,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -40,7 +40,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -58,7 +58,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -76,7 +76,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -94,7 +94,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -112,7 +112,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -130,7 +130,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -148,7 +148,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -166,7 +166,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -184,7 +184,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -202,7 +202,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -220,7 +220,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -238,7 +238,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -256,7 +256,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -274,7 +274,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -292,7 +292,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -310,7 +310,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -328,7 +328,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -346,7 +346,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -364,7 +364,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -382,7 +382,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -400,7 +400,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -418,7 +418,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -436,7 +436,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -454,7 +454,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -472,7 +472,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -490,7 +490,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -508,7 +508,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -526,7 +526,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -544,7 +544,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -562,7 +562,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -580,7 +580,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -598,7 +598,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -616,7 +616,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -634,7 +634,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -652,7 +652,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -670,7 +670,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -688,7 +688,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -706,7 +706,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -724,7 +724,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -742,7 +742,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -760,7 +760,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -778,7 +778,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -796,7 +796,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -814,7 +814,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -832,7 +832,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -850,7 +850,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -868,7 +868,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -886,7 +886,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -904,7 +904,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -922,7 +922,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -940,7 +940,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -958,7 +958,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -976,7 +976,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -994,7 +994,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1012,7 +1012,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1030,7 +1030,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1048,7 +1048,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1066,7 +1066,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1084,7 +1084,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1102,7 +1102,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1120,7 +1120,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1138,7 +1138,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1156,7 +1156,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1174,7 +1174,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1192,7 +1192,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1210,7 +1210,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1228,7 +1228,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1246,7 +1246,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1264,7 +1264,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1282,7 +1282,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1300,7 +1300,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1318,7 +1318,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1336,7 +1336,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1354,7 +1354,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1372,7 +1372,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1390,7 +1390,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1408,7 +1408,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1426,7 +1426,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1444,7 +1444,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1462,7 +1462,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1480,7 +1480,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1498,7 +1498,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1516,7 +1516,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1534,7 +1534,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1552,7 +1552,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1570,7 +1570,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1588,7 +1588,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1606,7 +1606,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1624,7 +1624,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1642,7 +1642,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1660,7 +1660,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1678,7 +1678,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1696,7 +1696,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1714,7 +1714,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1732,7 +1732,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1750,7 +1750,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1768,7 +1768,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1786,7 +1786,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1804,7 +1804,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1822,7 +1822,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1840,7 +1840,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1858,7 +1858,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1876,7 +1876,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1894,7 +1894,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1912,7 +1912,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1930,7 +1930,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1948,7 +1948,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1966,7 +1966,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -1984,7 +1984,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2002,7 +2002,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2020,7 +2020,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2038,7 +2038,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2056,7 +2056,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2074,7 +2074,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2092,7 +2092,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2110,7 +2110,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2128,7 +2128,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2146,7 +2146,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2164,7 +2164,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2182,7 +2182,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2200,7 +2200,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2218,7 +2218,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2236,7 +2236,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2254,7 +2254,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2272,7 +2272,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2290,7 +2290,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2308,7 +2308,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2326,7 +2326,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2344,7 +2344,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2362,7 +2362,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2380,7 +2380,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2398,7 +2398,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2416,7 +2416,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2434,7 +2434,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2452,7 +2452,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2470,7 +2470,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2488,7 +2488,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2506,7 +2506,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2524,7 +2524,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2542,7 +2542,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2560,7 +2560,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2578,7 +2578,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2596,7 +2596,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2614,7 +2614,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2632,7 +2632,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2650,7 +2650,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2668,7 +2668,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2686,7 +2686,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2704,7 +2704,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2722,7 +2722,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2740,7 +2740,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2758,7 +2758,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2776,7 +2776,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2794,7 +2794,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2812,7 +2812,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2830,7 +2830,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2848,7 +2848,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2866,7 +2866,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2884,7 +2884,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2902,7 +2902,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2920,7 +2920,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2938,7 +2938,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2956,7 +2956,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2974,7 +2974,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -2992,7 +2992,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3010,7 +3010,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3028,7 +3028,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3046,7 +3046,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3064,7 +3064,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3082,7 +3082,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3100,7 +3100,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3118,7 +3118,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3136,7 +3136,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3154,7 +3154,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3172,7 +3172,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3190,7 +3190,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3208,7 +3208,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3226,7 +3226,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3244,7 +3244,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3262,7 +3262,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3280,7 +3280,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3298,7 +3298,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3316,7 +3316,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3334,7 +3334,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3352,7 +3352,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3370,7 +3370,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3388,7 +3388,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3406,7 +3406,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3424,7 +3424,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3442,7 +3442,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3460,7 +3460,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3478,7 +3478,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3496,7 +3496,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3514,7 +3514,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3532,7 +3532,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3550,7 +3550,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3568,7 +3568,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3586,7 +3586,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3604,7 +3604,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3622,7 +3622,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3640,7 +3640,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3658,7 +3658,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3676,7 +3676,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3694,7 +3694,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3712,7 +3712,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3730,7 +3730,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3748,7 +3748,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3766,7 +3766,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3784,7 +3784,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3802,7 +3802,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3820,7 +3820,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3838,7 +3838,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3856,7 +3856,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3874,7 +3874,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3892,7 +3892,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3910,7 +3910,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3928,7 +3928,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3946,7 +3946,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3964,7 +3964,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -3982,7 +3982,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4000,7 +4000,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4018,7 +4018,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4036,7 +4036,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4054,7 +4054,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4072,7 +4072,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4090,7 +4090,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4108,7 +4108,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4126,7 +4126,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4144,7 +4144,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4162,7 +4162,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4180,7 +4180,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4198,7 +4198,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4216,7 +4216,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4234,7 +4234,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4252,7 +4252,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4270,7 +4270,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4288,7 +4288,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4306,7 +4306,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4324,7 +4324,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4342,7 +4342,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4360,7 +4360,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4378,7 +4378,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4396,7 +4396,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4414,7 +4414,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4432,7 +4432,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4450,7 +4450,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4468,7 +4468,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4486,7 +4486,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4504,7 +4504,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4522,7 +4522,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4540,7 +4540,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4558,7 +4558,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4576,7 +4576,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4594,7 +4594,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4612,7 +4612,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4630,7 +4630,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4648,7 +4648,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4666,7 +4666,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4684,7 +4684,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4702,7 +4702,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4720,7 +4720,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4738,7 +4738,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4756,7 +4756,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4774,7 +4774,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4792,7 +4792,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4810,7 +4810,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4828,7 +4828,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4846,7 +4846,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4864,7 +4864,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4882,7 +4882,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4900,7 +4900,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4918,7 +4918,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4936,7 +4936,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4954,7 +4954,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4972,7 +4972,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -4990,7 +4990,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5008,7 +5008,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5026,7 +5026,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5044,7 +5044,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5062,7 +5062,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5080,7 +5080,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5098,7 +5098,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5116,7 +5116,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5134,7 +5134,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5152,7 +5152,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5170,7 +5170,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5188,7 +5188,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5206,7 +5206,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5224,7 +5224,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5242,7 +5242,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5260,7 +5260,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5278,7 +5278,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5296,7 +5296,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5314,7 +5314,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5332,7 +5332,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5350,7 +5350,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5368,7 +5368,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5386,7 +5386,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5404,7 +5404,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5422,7 +5422,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5440,7 +5440,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5458,7 +5458,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5476,7 +5476,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5494,7 +5494,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5512,7 +5512,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5530,7 +5530,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5548,7 +5548,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5566,7 +5566,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5584,7 +5584,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5602,7 +5602,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5620,7 +5620,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5638,7 +5638,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5656,7 +5656,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5674,7 +5674,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5692,7 +5692,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5710,7 +5710,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5728,7 +5728,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5746,7 +5746,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5764,7 +5764,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5782,7 +5782,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5800,7 +5800,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5818,7 +5818,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5836,7 +5836,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5854,7 +5854,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5872,7 +5872,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5890,7 +5890,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5908,7 +5908,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5926,7 +5926,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5944,7 +5944,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5962,7 +5962,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5980,7 +5980,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -5998,7 +5998,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6016,7 +6016,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6034,7 +6034,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6052,7 +6052,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6070,7 +6070,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6088,7 +6088,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6106,7 +6106,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6124,7 +6124,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6142,7 +6142,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6160,7 +6160,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6178,7 +6178,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6196,7 +6196,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6214,7 +6214,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6232,7 +6232,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6250,7 +6250,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6268,7 +6268,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6286,7 +6286,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6304,7 +6304,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6322,7 +6322,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6340,7 +6340,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6358,7 +6358,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6376,7 +6376,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6394,7 +6394,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6412,7 +6412,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6430,7 +6430,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6448,7 +6448,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6466,7 +6466,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6484,7 +6484,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6502,7 +6502,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6520,7 +6520,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6538,7 +6538,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6556,7 +6556,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6574,7 +6574,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6592,7 +6592,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6610,7 +6610,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6628,7 +6628,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6646,7 +6646,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6664,7 +6664,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6682,7 +6682,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6700,7 +6700,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6718,7 +6718,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6736,7 +6736,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6754,7 +6754,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6772,7 +6772,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6790,7 +6790,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6808,7 +6808,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6826,7 +6826,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6844,7 +6844,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6862,7 +6862,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6880,7 +6880,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6898,7 +6898,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6916,7 +6916,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6934,7 +6934,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6952,7 +6952,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6970,7 +6970,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -6988,7 +6988,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7006,7 +7006,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7024,7 +7024,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7042,7 +7042,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7060,7 +7060,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7078,7 +7078,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7096,7 +7096,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7114,7 +7114,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7132,7 +7132,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7150,7 +7150,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7168,7 +7168,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7186,7 +7186,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7204,7 +7204,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7222,7 +7222,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7240,7 +7240,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7258,7 +7258,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7276,7 +7276,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7294,7 +7294,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7312,7 +7312,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7330,7 +7330,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7348,7 +7348,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7366,7 +7366,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7384,7 +7384,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7402,7 +7402,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7420,7 +7420,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7438,7 +7438,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7456,7 +7456,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7474,7 +7474,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7492,7 +7492,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7510,7 +7510,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7528,7 +7528,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7546,7 +7546,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7564,7 +7564,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7582,7 +7582,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7600,7 +7600,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7618,7 +7618,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7636,7 +7636,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7654,7 +7654,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7672,7 +7672,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7690,7 +7690,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7708,7 +7708,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7726,7 +7726,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7744,7 +7744,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7762,7 +7762,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7780,7 +7780,79 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 4, class_id = 11 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001169');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 4, 11, 0, 1, NOW(), 'c0010002-0000-0000-0000-000000001169');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Lupride', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001170');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 4, 11, 0, 1, NOW(), 'c0010002-0000-0000-0000-000000001170');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Gonal F', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001171');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 4, 11, 0, 1, NOW(), 'c0010002-0000-0000-0000-000000001171');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'HMG', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001172');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 4, 11, 0, 1, NOW(), 'c0010002-0000-0000-0000-000000001172');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Cetrotide', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 11, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -7798,7 +7870,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7816,7 +7888,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7834,7 +7906,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7852,7 +7924,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'years', 0, 0, 130);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'years', 0, 0, 130); END IF;
         
     END IF;
@@ -7870,7 +7942,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7888,7 +7960,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7906,7 +7978,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7924,7 +7996,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'years', 0, 0, 130);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'years', 0, 0, 130); END IF;
         
     END IF;
@@ -7942,7 +8014,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'kg/m2', 1, 5, 90);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'kg/m2', 1, 5, 90); END IF;
         
     END IF;
@@ -7960,7 +8032,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7978,7 +8050,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -7996,7 +8068,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'kg/m2', 1, 5, 90);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'kg/m2', 1, 5, 90); END IF;
         
     END IF;
@@ -8014,7 +8086,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8032,7 +8104,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8050,7 +8122,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8068,7 +8140,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8086,7 +8158,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8104,7 +8176,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8122,7 +8194,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'years', 0, 0, 80);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'years', 0, 0, 80); END IF;
         
     END IF;
@@ -8140,7 +8212,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'years', 0, 0, 80);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'years', 0, 0, 80); END IF;
         
     END IF;
@@ -8158,7 +8230,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 30);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 30); END IF;
         
     END IF;
@@ -8176,7 +8248,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 30);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 30); END IF;
         
     END IF;
@@ -8194,7 +8266,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 30);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 30); END IF;
         
     END IF;
@@ -8212,7 +8284,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 30);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 30); END IF;
         
     END IF;
@@ -8230,7 +8302,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 30);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 30); END IF;
         
     END IF;
@@ -8248,7 +8320,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8266,7 +8338,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8284,7 +8356,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8302,7 +8374,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8320,7 +8392,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8338,7 +8410,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8356,7 +8428,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8374,7 +8446,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8392,7 +8464,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8410,7 +8482,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8428,7 +8500,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8446,7 +8518,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8464,7 +8536,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8482,7 +8554,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -8500,7 +8572,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8518,7 +8590,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8536,7 +8608,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -8554,7 +8626,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mIU/mL', 1, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mIU/mL', 1, 0, 100); END IF;
         
     END IF;
@@ -8572,7 +8644,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'ng/dL', 1, 0, 2000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'ng/dL', 1, 0, 2000); END IF;
         
     END IF;
@@ -8590,7 +8662,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -8608,7 +8680,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8626,7 +8698,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8644,7 +8716,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -8662,7 +8734,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 50);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 50); END IF;
         
     END IF;
@@ -8680,7 +8752,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -8698,7 +8770,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8716,7 +8788,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8734,7 +8806,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -8752,7 +8824,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 50);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 50); END IF;
         
     END IF;
@@ -8770,7 +8842,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -8788,7 +8860,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8806,7 +8878,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 50);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 50); END IF;
         
     END IF;
@@ -8824,7 +8896,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -8842,7 +8914,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8860,7 +8932,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8878,7 +8950,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -8896,7 +8968,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8914,7 +8986,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8932,7 +9004,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8950,7 +9022,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8968,7 +9040,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -8986,7 +9058,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9004,7 +9076,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9022,7 +9094,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9040,7 +9112,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9058,7 +9130,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9076,7 +9148,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9094,7 +9166,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9112,7 +9184,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9130,7 +9202,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9148,7 +9220,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9166,7 +9238,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9184,7 +9256,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9202,7 +9274,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9220,7 +9292,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9238,7 +9310,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9256,7 +9328,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9274,7 +9346,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9292,7 +9364,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9310,7 +9382,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9328,7 +9400,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9346,7 +9418,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9364,7 +9436,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9382,7 +9454,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9400,7 +9472,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9418,7 +9490,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9436,7 +9508,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9454,7 +9526,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9472,7 +9544,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9490,7 +9562,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9508,7 +9580,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9526,7 +9598,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9544,7 +9616,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9562,7 +9634,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9580,7 +9652,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9598,7 +9670,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9616,7 +9688,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9634,7 +9706,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9652,7 +9724,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9670,7 +9742,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 50);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 50); END IF;
         
     END IF;
@@ -9688,7 +9760,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9706,7 +9778,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9724,7 +9796,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -9742,7 +9814,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm3', 2, 0, 200);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm3', 2, 0, 200); END IF;
         
     END IF;
@@ -9760,7 +9832,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm3', 2, 0, 200);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm3', 2, 0, 200); END IF;
         
     END IF;
@@ -9778,7 +9850,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9796,7 +9868,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'ng/mL', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'ng/mL', 1, NULL, NULL); END IF;
         
     END IF;
@@ -9814,7 +9886,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mIU/mL', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mIU/mL', 1, NULL, NULL); END IF;
         
     END IF;
@@ -9832,7 +9904,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mIU/mL', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mIU/mL', 1, NULL, NULL); END IF;
         
     END IF;
@@ -9850,7 +9922,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'uIU/mL', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'uIU/mL', 1, NULL, NULL); END IF;
         
     END IF;
@@ -9868,7 +9940,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'ng/mL', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'ng/mL', 1, NULL, NULL); END IF;
         
     END IF;
@@ -9886,7 +9958,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9904,7 +9976,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9922,7 +9994,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9940,7 +10012,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9958,7 +10030,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -9976,7 +10048,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -9994,7 +10066,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 1, NULL, NULL); END IF;
         
     END IF;
@@ -10012,7 +10084,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 1, NULL, NULL); END IF;
         
     END IF;
@@ -10030,7 +10102,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 1, NULL, NULL); END IF;
         
     END IF;
@@ -10048,7 +10120,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm3', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm3', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10066,7 +10138,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10084,7 +10156,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10102,7 +10174,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10120,7 +10192,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10138,7 +10210,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10156,7 +10228,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10174,7 +10246,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10192,7 +10264,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10210,7 +10282,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10228,7 +10300,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10246,7 +10318,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10264,7 +10336,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'degrees', 1, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'degrees', 1, NULL, NULL); END IF;
         
     END IF;
@@ -10282,7 +10354,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10300,7 +10372,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10318,7 +10390,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm3', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm3', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10336,7 +10408,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm3', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm3', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10354,7 +10426,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10372,7 +10444,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm3', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm3', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10390,7 +10462,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10408,7 +10480,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10426,7 +10498,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10444,7 +10516,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10462,7 +10534,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10480,7 +10552,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10498,7 +10570,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10516,7 +10588,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10534,7 +10606,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10552,7 +10624,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10570,7 +10642,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, NULL, NULL); END IF;
         
     END IF;
@@ -10588,7 +10660,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10606,7 +10678,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10624,7 +10696,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10642,7 +10714,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10660,7 +10732,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10678,7 +10750,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mm', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mm', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10696,7 +10768,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10714,7 +10786,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10732,7 +10804,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10750,7 +10822,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10768,7 +10840,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10786,7 +10858,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10804,7 +10876,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10822,7 +10894,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10840,7 +10912,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10858,7 +10930,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10876,7 +10948,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -10894,7 +10966,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10912,7 +10984,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -10930,7 +11002,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10948,7 +11020,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10966,7 +11038,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 2, NULL, NULL); END IF;
         
     END IF;
@@ -10984,7 +11056,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'cm', 2, NULL, NULL);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'cm', 2, NULL, NULL); END IF;
         
     END IF;
@@ -11002,7 +11074,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11020,7 +11092,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11038,7 +11110,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11056,7 +11128,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11074,7 +11146,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11092,7 +11164,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11110,7 +11182,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11128,7 +11200,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11146,7 +11218,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11164,7 +11236,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mL', 1, 0, 20);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mL', 1, 0, 20); END IF;
         
     END IF;
@@ -11182,7 +11254,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'million/mL', 1, 0, 1000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'million/mL', 1, 0, 1000); END IF;
         
     END IF;
@@ -11200,7 +11272,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11218,7 +11290,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11236,7 +11308,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11254,7 +11326,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11272,7 +11344,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11290,7 +11362,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11308,7 +11380,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -11326,7 +11398,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -11344,7 +11416,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mm', 1, 0, 30);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mm', 1, 0, 30); END IF;
         
     END IF;
@@ -11362,7 +11434,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11380,7 +11452,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'pg/mL', 1, 0, 20000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'pg/mL', 1, 0, 20000); END IF;
         
     END IF;
@@ -11398,7 +11470,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'ng/mL', 2, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'ng/mL', 2, 0, 100); END IF;
         
     END IF;
@@ -11416,7 +11488,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11434,7 +11506,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11452,7 +11524,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11470,7 +11542,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11488,7 +11560,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11506,7 +11578,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11524,7 +11596,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11542,7 +11614,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11560,7 +11632,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11578,7 +11650,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11596,7 +11668,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, '%', 1, 0, 500);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, '%', 1, 0, 500); END IF;
         
     END IF;
@@ -11614,7 +11686,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, '%', 1, 0, 500);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, '%', 1, 0, 500); END IF;
         
     END IF;
@@ -11632,7 +11704,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11650,7 +11722,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11668,7 +11740,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11686,7 +11758,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11704,7 +11776,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11722,7 +11794,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11740,7 +11812,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 150);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 150); END IF;
         
     END IF;
@@ -11758,7 +11830,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11776,7 +11848,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11794,7 +11866,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11812,7 +11884,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11830,7 +11902,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11848,7 +11920,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11866,7 +11938,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11884,7 +11956,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11902,7 +11974,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'million/mL', 1, 0, 1000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'million/mL', 1, 0, 1000); END IF;
         
     END IF;
@@ -11920,7 +11992,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, '%', 1, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, '%', 1, 0, 100); END IF;
         
     END IF;
@@ -11938,7 +12010,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11956,7 +12028,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -11974,7 +12046,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -11992,7 +12064,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'days', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'days', 0, 0, 100); END IF;
         
     END IF;
@@ -12010,7 +12082,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'IU', 1, 0, 5000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'IU', 1, 0, 5000); END IF;
         
     END IF;
@@ -12028,7 +12100,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'IU', 1, 0, 5000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'IU', 1, 0, 5000); END IF;
         
     END IF;
@@ -12046,7 +12118,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'IU', 1, 0, 5000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'IU', 1, 0, 5000); END IF;
         
     END IF;
@@ -12064,7 +12136,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'IU', 1, 0, 50000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'IU', 1, 0, 50000); END IF;
         
     END IF;
@@ -12082,7 +12154,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'IU', 1, 0, 50000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'IU', 1, 0, 50000); END IF;
         
     END IF;
@@ -12100,7 +12172,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'IU', 1, 0, 50000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'IU', 1, 0, 50000); END IF;
         
     END IF;
@@ -12118,7 +12190,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mg', 2, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mg', 2, 0, 100); END IF;
         
     END IF;
@@ -12136,7 +12208,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12154,7 +12226,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'days', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'days', 0, 0, 100); END IF;
         
     END IF;
@@ -12172,7 +12244,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12190,7 +12262,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12208,7 +12280,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'IU', 2, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'IU', 2, 0, 100); END IF;
         
     END IF;
@@ -12226,7 +12298,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'days', 0, 0, 365);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'days', 0, 0, 365); END IF;
         
     END IF;
@@ -12244,7 +12316,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12262,7 +12334,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -12280,7 +12352,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12298,7 +12370,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -12316,7 +12388,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12334,7 +12406,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -12352,7 +12424,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12370,7 +12442,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -12388,7 +12460,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12406,7 +12478,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -12424,7 +12496,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12442,7 +12514,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 0, 0, 100); END IF;
         
     END IF;
@@ -12460,7 +12532,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12478,7 +12550,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12496,7 +12568,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'oocytes', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'oocytes', 0, 0, 100); END IF;
         
     END IF;
@@ -12514,7 +12586,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, '%', 1, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, '%', 1, 0, 100); END IF;
         
     END IF;
@@ -12532,7 +12604,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'embryos', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'embryos', 0, 0, 100); END IF;
         
     END IF;
@@ -12550,7 +12622,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, '%', 1, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, '%', 1, 0, 100); END IF;
         
     END IF;
@@ -12568,7 +12640,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'embryos', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'embryos', 0, 0, 100); END IF;
         
     END IF;
@@ -12586,7 +12658,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'embryos', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'embryos', 0, 0, 100); END IF;
         
     END IF;
@@ -12604,7 +12676,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12622,7 +12694,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12640,7 +12712,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12658,7 +12730,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12676,7 +12748,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12694,7 +12766,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12712,7 +12784,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'embryos', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'embryos', 0, 0, 100); END IF;
         
     END IF;
@@ -12730,7 +12802,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12748,7 +12820,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12766,7 +12838,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12784,7 +12856,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'embryos', 0, 0, 100);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'embryos', 0, 0, 100); END IF;
         
     END IF;
@@ -12802,7 +12874,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12820,7 +12892,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12838,7 +12910,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12856,7 +12928,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12874,7 +12946,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12892,7 +12964,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'embryos', 0, 0, 10);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'embryos', 0, 0, 10); END IF;
         
     END IF;
@@ -12910,7 +12982,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -12928,7 +13000,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12946,7 +13018,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mm', 1, 1.0, 30.0);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mm', 1, 1.0, 30.0); END IF;
         
     END IF;
@@ -12964,7 +13036,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -12982,7 +13054,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13000,7 +13072,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13018,7 +13090,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13036,7 +13108,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13054,7 +13126,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13072,7 +13144,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13090,7 +13162,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13108,7 +13180,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'mIU/mL', 1, 0, 500000);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'mIU/mL', 1, 0, 500000); END IF;
         
     END IF;
@@ -13126,7 +13198,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13144,7 +13216,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13162,7 +13234,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13180,7 +13252,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13198,7 +13270,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13216,7 +13288,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'weeks', 1, 10, 45);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'weeks', 1, 10, 45); END IF;
         
     END IF;
@@ -13234,7 +13306,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13252,7 +13324,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'kg', 1, 0.3, 8.0);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'kg', 1, 0.3, 8.0); END IF;
         
     END IF;
@@ -13270,7 +13342,7 @@ BEGIN
         INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'score', 0, 0, 10);
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 1, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'score', 0, 0, 10); END IF;
         
     END IF;
@@ -13288,7 +13360,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13306,7 +13378,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13324,7 +13396,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13342,7 +13414,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13360,7 +13432,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13378,7 +13450,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13396,7 +13468,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13414,7 +13486,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13432,7 +13504,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13450,7 +13522,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13468,7 +13540,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13486,7 +13558,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13504,7 +13576,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13522,7 +13594,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13540,7 +13612,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 3, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 3, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;
     END IF;
@@ -13558,7 +13630,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13576,7 +13648,7 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 2, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -13594,7 +13666,115 @@ BEGIN
         
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = 6, class_id = 7 WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000323');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 4, 10, 1, 1, NOW(), 'c0010001-0000-0000-0000-000000000323');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Monitoring Sheet Drug Entry Group', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 4, class_id = 10, is_set = 1 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000324');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 2, 7, 0, 1, NOW(), 'c0010001-0000-0000-0000-000000000324');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Monitoring Sheet Drug Medication', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000325');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 6, 7, 0, 1, NOW(), 'c0010001-0000-0000-0000-000000000325');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Monitoring Sheet Drug Date (DT)', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 6, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
+        DELETE FROM concept_numeric WHERE concept_id = @existing_id;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000326');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 1, 7, 0, 1, NOW(), 'c0010001-0000-0000-0000-000000000326');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Monitoring Sheet Drug Day', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, 'day', 0, 1, 15);
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
+        IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, 'day', 0, 1, 15); END IF;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000327');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 1, 7, 0, 1, NOW(), 'c0010001-0000-0000-0000-000000000327');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Monitoring Sheet Drug Dosage', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, NULL, 1, 0, 50000);
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 1, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
+        IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, NULL, 1, 0, 50000); END IF;
+        
+    END IF;
+    
+
+    SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    IF @existing_id IS NULL THEN
+        INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
+        VALUES (0, 2, 7, 0, 1, NOW(), 'c0010001-0000-0000-0000-000000000328');
+        SET @new_id = LAST_INSERT_ID();
+        
+        INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
+        VALUES (@new_id, 'Monitoring Sheet Day', 'en', 1, 1, NOW(), 'FULLY_SPECIFIED', 0, UUID());
+        
+        
+    ELSE
+        SET @new_id = @existing_id;
+        UPDATE concept SET datatype_id = 2, class_id = 7, is_set = 0 WHERE concept_id = @existing_id;
         DELETE FROM concept_numeric WHERE concept_id = @existing_id;
         
     END IF;
@@ -22048,6 +22228,236 @@ AND answer_concept = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000
 
     SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000321');
     SET @a_id = (SELECT concept_id FROM concept WHERE uuid = '1118AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000324');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001169');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000324');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001170');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000324');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001171');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000324');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001172');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @set_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000323');
+    SET @member_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000324');
+    IF @set_id IS NOT NULL AND @member_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_set WHERE concept_set = @set_id AND concept_id = @member_id) THEN
+            INSERT INTO concept_set (concept_id, concept_set, sort_weight, creator, date_created, uuid)
+            VALUES (@member_id, @set_id, 1.0, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @set_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000323');
+    SET @member_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000327');
+    IF @set_id IS NOT NULL AND @member_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_set WHERE concept_set = @set_id AND concept_id = @member_id) THEN
+            INSERT INTO concept_set (concept_id, concept_set, sort_weight, creator, date_created, uuid)
+            VALUES (@member_id, @set_id, 2.0, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @set_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000323');
+    SET @member_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000325');
+    IF @set_id IS NOT NULL AND @member_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_set WHERE concept_set = @set_id AND concept_id = @member_id) THEN
+            INSERT INTO concept_set (concept_id, concept_set, sort_weight, creator, date_created, uuid)
+            VALUES (@member_id, @set_id, 3.0, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @set_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000323');
+    SET @member_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000326');
+    IF @set_id IS NOT NULL AND @member_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_set WHERE concept_set = @set_id AND concept_id = @member_id) THEN
+            INSERT INTO concept_set (concept_id, concept_set, sort_weight, creator, date_created, uuid)
+            VALUES (@member_id, @set_id, 4.0, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001029');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001030');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001031');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001032');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001033');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001034');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001035');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001036');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001037');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001038');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001039');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001040');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001041');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001042');
+    IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
+            INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
+            VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    
+
+    SET @q_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010001-0000-0000-0000-000000000328');
+    SET @a_id = (SELECT concept_id FROM concept WHERE uuid = 'c0010002-0000-0000-0000-000000001043');
     IF @q_id IS NOT NULL AND @a_id IS NOT NULL THEN
         IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
             INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)

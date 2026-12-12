@@ -1,0 +1,124 @@
+{
+  "name": "AIIMS Visit: Monitoring Sheet - Input 3",
+  "description": "AIIMS Department of Reproductive Medicine & IVF - Monitoring Sheet Input 3",
+  "version": "1.0",
+  "published": true,
+  "retired": false,
+  "encounter": "Consultation",
+  "processor": "EncounterFormProcessor",
+  "referencedForms": [],
+  "pages": [
+    {
+      "label": "Monitoring Sheet - Input 3",
+      "sections": [
+        {
+          "label": "Day & Date",
+          "isExpanded": true,
+          "questions": [
+            {
+              "label": "Day",
+              "type": "obs",
+              "id": "monitoring_sheet_day",
+              "required": "true",
+              "questionOptions": {
+                "rendering": "select",
+                "concept": "c0010001-0000-0000-0000-000000000328",
+                "answers": [
+                  { "concept": "c0010002-0000-0000-0000-000000001029", "label": "Day 1" },
+                  { "concept": "c0010002-0000-0000-0000-000000001030", "label": "Day 2" },
+                  { "concept": "c0010002-0000-0000-0000-000000001031", "label": "Day 3" },
+                  { "concept": "c0010002-0000-0000-0000-000000001032", "label": "Day 4" },
+                  { "concept": "c0010002-0000-0000-0000-000000001033", "label": "Day 5" },
+                  { "concept": "c0010002-0000-0000-0000-000000001034", "label": "Day 6" },
+                  { "concept": "c0010002-0000-0000-0000-000000001035", "label": "Day 7" },
+                  { "concept": "c0010002-0000-0000-0000-000000001036", "label": "Day 8" },
+                  { "concept": "c0010002-0000-0000-0000-000000001037", "label": "Day 9" },
+                  { "concept": "c0010002-0000-0000-0000-000000001038", "label": "Day 10" },
+                  { "concept": "c0010002-0000-0000-0000-000000001039", "label": "Day 11" },
+                  { "concept": "c0010002-0000-0000-0000-000000001040", "label": "Day 12" },
+                  { "concept": "c0010002-0000-0000-0000-000000001041", "label": "Day 13" },
+                  { "concept": "c0010002-0000-0000-0000-000000001042", "label": "Day 14" },
+                  { "concept": "c0010002-0000-0000-0000-000000001043", "label": "Day 15" }
+                ]
+              }
+            },
+            {
+              "label": "DT (Date)",
+              "type": "obs",
+              "id": "monitoring_sheet_drug_date",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "date",
+                "concept": "c0010001-0000-0000-0000-000000000325"
+              }
+            }
+          ]
+        },
+        {
+          "label": "Medications",
+          "isExpanded": true,
+          "questions": [
+            {
+              "label": "Drug Administration Entry",
+              "type": "obsGroup",
+              "id": "monitoring_sheet_drug_entry_group",
+              "questionOptions": {
+                "concept": "c0010001-0000-0000-0000-000000000323",
+                "rendering": "repeating"
+              },
+              "questions": [
+                {
+                  "label": "Medication",
+                  "type": "obs",
+                  "id": "monitoring_sheet_drug_medication",
+                  "required": "false",
+                  "questionOptions": {
+                    "rendering": "select",
+                    "concept": "c0010001-0000-0000-0000-000000000324",
+                    "answers": [
+                      {
+                        "concept": "c0010002-0000-0000-0000-000000001169",
+                        "label": "Lupride"
+                      },
+                      {
+                        "concept": "c0010002-0000-0000-0000-000000001170",
+                        "label": "Gonal F"
+                      },
+                      {
+                        "concept": "c0010002-0000-0000-0000-000000001171",
+                        "label": "HMG"
+                      },
+                      {
+                        "concept": "c0010002-0000-0000-0000-000000001172",
+                        "label": "Cetrotide"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "label": "Dosage",
+                  "type": "obs",
+                  "id": "monitoring_sheet_drug_dosage",
+                  "required": "false",
+                  "questionOptions": {
+                    "rendering": "number",
+                    "concept": "c0010001-0000-0000-0000-000000000327",
+                    "min": 0,
+                    "max": 50000
+                  },
+                  "validators": [
+                    {
+                      "type": "js_expression",
+                      "failsWhenExpression": "myValue !== '' && myValue !== null && myValue !== undefined && (Number(myValue) < 0 || Number(myValue) > 50000)",
+                      "message": "Dosage must be between 0 and 50000."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

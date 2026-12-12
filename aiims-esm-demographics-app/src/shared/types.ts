@@ -38,6 +38,7 @@ export interface ObsItem {
   concept: ConceptDisplay;
   value: ObsValue;
   obsDatetime: string;
+  groupMembers?: ObsItem[];
 }
 
 export interface EncounterItem {

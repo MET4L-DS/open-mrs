@@ -15,6 +15,7 @@ export interface DashboardToolbarProps {
   updateButtonText?: string;
   isMutating?: boolean;
   hidePrimaryActionOnEmpty?: boolean;
+  allowAddNew?: boolean;
 }
 
 export const DashboardToolbar: React.FC<DashboardToolbarProps> = ({
@@ -28,11 +29,12 @@ export const DashboardToolbar: React.FC<DashboardToolbarProps> = ({
   updateButtonText,
   isMutating = false,
   hidePrimaryActionOnEmpty = false,
+  allowAddNew = false,
 }) => {
   const { t } = useTranslation();
 
   const handleAction = () => {
-    if (hasData && onUpdate) {
+    if (hasData && !allowAddNew && onUpdate) {
       onUpdate();
     } else {
       onRecord();
@@ -69,7 +71,7 @@ export const DashboardToolbar: React.FC<DashboardToolbarProps> = ({
           iconDescription={t('refresh', 'Refresh')}
           tooltipPosition="bottom"
         />
-        {hasData ? (
+        {hasData && !allowAddNew ? (
           <Button
             kind="primary"
             size="md"
@@ -79,7 +81,7 @@ export const DashboardToolbar: React.FC<DashboardToolbarProps> = ({
             {updateButtonText || t('updateData', 'Update')}
           </Button>
         ) : (
-          !hidePrimaryActionOnEmpty && (
+          (!hidePrimaryActionOnEmpty || hasData) && (
             <Button
               kind="primary"
               size="md"

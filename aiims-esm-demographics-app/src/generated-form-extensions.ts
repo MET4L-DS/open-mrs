@@ -71,6 +71,7 @@ export const FORM_MODULES: Record<string, DashboardLoader> = {
   'examination-infant': () => import('./examination-infant/examination-infant-dashboard.component'),
   'monitoring-sheet-input-1': () => import('./monitoring-sheet-input-1/monitoring-sheet-input-1-dashboard.component'),
   'monitoring-sheet-input-2': () => import('./monitoring-sheet-input-2/monitoring-sheet-input-2-dashboard.component'),
+  'monitoring-sheet-input-3': () => import('./monitoring-sheet-input-3/monitoring-sheet-input-3-dashboard.component'),
 };
 
 // Generate Single-SPA extension lifecycles
@@ -179,6 +180,8 @@ export const {
   aiimsMonitoringSheetInput1Dashboard,
   aiimsMonitoringSheetInput2DashboardLink,
   aiimsMonitoringSheetInput2Dashboard,
+  aiimsMonitoringSheetInput3DashboardLink,
+  aiimsMonitoringSheetInput3Dashboard,
 } = _extensions;
 
 // Feature module re-exports
@@ -218,3 +221,4 @@ export * from './post-ivf-investigation';
 export * from './examination-infant';
 export * from './monitoring-sheet-input-1';
 export * from './monitoring-sheet-input-2';
+export * from './monitoring-sheet-input-3';

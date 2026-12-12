@@ -21,6 +21,7 @@ export interface FormDashboardShellProps {
   noRecordedText: string;
   recordButtonText: string;
   updateButtonText: string;
+  allowAddNew?: boolean;
   children: React.ReactNode;
 }
 
@@ -40,6 +41,7 @@ export const FormDashboardShell: React.FC<FormDashboardShellProps> = ({
   noRecordedText,
   recordButtonText,
   updateButtonText,
+  allowAddNew = false,
   children,
 }) => {
   const { t } = useTranslation();
@@ -122,6 +124,7 @@ export const FormDashboardShell: React.FC<FormDashboardShellProps> = ({
         recordButtonText={recordButtonText}
         updateButtonText={updateButtonText}
         hidePrimaryActionOnEmpty={true}
+        allowAddNew={allowAddNew}
       />
 
       {!hasData ? (

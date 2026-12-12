@@ -56,7 +56,7 @@ export function useFormEncounter(
     params.set('order', 'desc');
     params.set(
       'v',
-      'custom:(uuid,encounterDatetime,form:(uuid,name),obs:(uuid,concept:(uuid,display),value,obsDatetime)'
+      'custom:(uuid,encounterDatetime,form:(uuid,name),obs:(uuid,concept:(uuid,display),value,obsDatetime,groupMembers:(uuid,concept:(uuid,display),value,obsDatetime))'
     );
     return params.toString();
   }, [patientUuid, formUuid, encounterTypeUuid]);
@@ -155,6 +155,14 @@ export function useFormEncounter(
     return Array.from(new Set(formatted));
   }, [obsByConcept]);
 
+  const getObsGroups = useCallback((groupConceptUuid: ConceptUuid): ObsItem[][] => {
+    const list = obsByConcept.get(groupConceptUuid);
+    if (!list) return [];
+    return list
+      .filter(item => Array.isArray(item.groupMembers) && item.groupMembers.length > 0)
+      .map(item => item.groupMembers as ObsItem[]);
+  }, [obsByConcept]);
+
   return {
     latestEncounter,
     encounters: formEncounters,
@@ -165,6 +173,7 @@ export function useFormEncounter(
     getObsValue,
     getOptionalObsValue,
     getObsValues,
+    getObsGroups,
     obsByConcept,
   };
 }

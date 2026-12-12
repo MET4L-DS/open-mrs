@@ -276,6 +276,12 @@ To maintain agility and avoid blocking clinical deployment pending terminology l
 | `c0010001-0000-0000-0000-000000000320` | Monitoring Sheet Agonist/Antagonist | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 37: Agonist / Antagonist |
 | `c0010001-0000-0000-0000-000000000321` | Monitoring Sheet Consent | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 37: Consent (Done / Not done) |
 | `c0010001-0000-0000-0000-000000000322` | Monitoring Sheet PAC Date | Date | Question | Local / Monitoring Sheet | — | — | Active | Form 37: PAC Date |
+| `c0010001-0000-0000-0000-000000000323` | Monitoring Sheet Drug Entry Group | N/A | ConvSet | Local / Monitoring Sheet | — | — | Active | Form 38: Repeating obsGroup (`is_set=1`) |
+| `c0010001-0000-0000-0000-000000000324` | Monitoring Sheet Drug Medication | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 38: Lupride, Gonal F, HMG, Cetrotide |
+| `c0010001-0000-0000-0000-000000000325` | Monitoring Sheet Drug Date (DT) | Date | Question | Local / Monitoring Sheet | — | — | Active | Form 38: Drug administration date |
+| `c0010001-0000-0000-0000-000000000326` | Monitoring Sheet Drug Day | Numeric | Question | Local / Monitoring Sheet | — | — | Active | Form 38: Cycle day (1–15) |
+| `c0010001-0000-0000-0000-000000000327` | Monitoring Sheet Drug Dosage | Numeric | Question | Local / Monitoring Sheet | — | — | Active | Form 38: Drug dosage (no unit, 0–50000) |
+| `c0010001-0000-0000-0000-000000000328` | Monitoring Sheet Day | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 38: Cycle day selection (Day 1 to Day 15) |
 
 ---
 
@@ -538,6 +544,10 @@ To maintain agility and avoid blocking clinical deployment pending terminology l
 |:---|:---|:---|:---:|:---:|:---:|
 | `c0010002-0000-0000-0000-000000001167` | IVF + ICSI | Local / ART | — | — | Active |
 | `c0010002-0000-0000-0000-000000001168` | Done | Local / Monitoring Sheet | — | — | Active |
+| `c0010002-0000-0000-0000-000000001169` | Lupride | Local / Monitoring Sheet | — | — | Active |
+| `c0010002-0000-0000-0000-000000001170` | Gonal F | Local / Monitoring Sheet | — | — | Active |
+| `c0010002-0000-0000-0000-000000001171` | HMG | Local / Monitoring Sheet | — | — | Active |
+| `c0010002-0000-0000-0000-000000001172` | Cetrotide | Local / Monitoring Sheet | — | — | Active |
 
 ---
 

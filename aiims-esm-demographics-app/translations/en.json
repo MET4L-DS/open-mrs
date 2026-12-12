@@ -785,5 +785,19 @@
   "monitoringSheetMedicalIllness": "Medical Illness",
   "monitoringSheetOcp": "OCP",
   "monitoringSheetPacDate": "PAC (Date)",
-  "monitoringSheetTb": "TB"
+  "monitoringSheetTb": "TB",
+  "aiimsMonitoringSheetInput3Title": "Monitoring Sheet - Input 3",
+  "monitoringSheetInput3Details": "Monitoring Sheet - Input 3 Details",
+  "loadingMonitoringSheetInput3": "Loading Monitoring Sheet - Input 3...",
+  "noRecordedMonitoringSheetInput3Encounter": "No AIIMS Visit: Monitoring Sheet - Input 3 encounter recorded yet",
+  "noMonitoringSheetInput3Body": "No clinical intake details have been submitted for this patient yet.",
+  "noMonitoringSheetInput3Recorded": "No Monitoring Sheet - Input 3 recorded",
+  "recordMonitoringSheetInput3": "Record Monitoring Sheet - Input 3",
+  "updateMonitoringSheetInput3": "Update Monitoring Sheet - Input 3",
+  "monitoringSheetDayValue": "Day {{day}}",
+  "monitoringSheetDrugEntries": "Drug Entries",
+  "monitoringSheetMedication": "Medication",
+  "monitoringSheetDosage": "Dosage",
+  "addMonitoringSheetInput3Entry": "Add Entry",
+  "editDayEntry": "Edit"
 }

@@ -42,7 +42,7 @@ print("Connected to:", res.strip())
 
 sql_statements = []
 
-def add_concept_sql(c_uuid, name, datatype_id, class_id=7, is_numeric=False, units=None, allow_decimal=0, low_abs=None, hi_abs=None):
+def add_concept_sql(c_uuid, name, datatype_id, class_id=7, is_numeric=False, units=None, allow_decimal=0, low_abs=None, hi_abs=None, is_set=0):
     is_numeric = is_numeric or (datatype_id == 1)
     safe_name = name.replace("'", "''")
     # Check if concept already exists by UUID
@@ -50,7 +50,7 @@ def add_concept_sql(c_uuid, name, datatype_id, class_id=7, is_numeric=False, uni
     SET @existing_id = (SELECT concept_id FROM concept WHERE uuid = '{c_uuid}');
     IF @existing_id IS NULL THEN
         INSERT INTO concept (retired, datatype_id, class_id, is_set, creator, date_created, uuid)
-        VALUES (0, {datatype_id}, {class_id}, 0, 1, NOW(), '{c_uuid}');
+        VALUES (0, {datatype_id}, {class_id}, {is_set}, 1, NOW(), '{c_uuid}');
         SET @new_id = LAST_INSERT_ID();
         
         INSERT INTO concept_name (concept_id, name, locale, locale_preferred, creator, date_created, concept_name_type, voided, uuid)
@@ -59,7 +59,7 @@ def add_concept_sql(c_uuid, name, datatype_id, class_id=7, is_numeric=False, uni
         {"INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@new_id, " + (f"'{units}'" if units else "NULL") + f", {allow_decimal}, " + (str(low_abs) if low_abs is not None else "NULL") + f", " + (str(hi_abs) if hi_abs is not None else "NULL") + ");" if is_numeric else ""}
     ELSE
         SET @new_id = @existing_id;
-        UPDATE concept SET datatype_id = {datatype_id}, class_id = {class_id} WHERE concept_id = @existing_id;
+        UPDATE concept SET datatype_id = {datatype_id}, class_id = {class_id}, is_set = {is_set} WHERE concept_id = @existing_id;
         {"IF NOT EXISTS (SELECT 1 FROM concept_numeric WHERE concept_id = @existing_id) THEN INSERT INTO concept_numeric (concept_id, units, allow_decimal, low_absolute, hi_absolute) VALUES (@existing_id, " + (f"'{units}'" if units else "NULL") + f", {allow_decimal}, " + (str(low_abs) if low_abs is not None else "NULL") + f", " + (str(hi_abs) if hi_abs is not None else "NULL") + "); END IF;" if is_numeric else "DELETE FROM concept_numeric WHERE concept_id = @existing_id;"}
         {"UPDATE obs o JOIN concept_name cn ON o.value_coded = cn.concept_id AND cn.locale = 'en' AND cn.locale_preferred = 1 SET o.value_text = cn.name, o.value_coded = NULL WHERE o.concept_id = @existing_id AND o.value_coded IS NOT NULL;" if datatype_id == 3 else ""}
     END IF;
@@ -74,6 +74,19 @@ def add_answer_sql(question_uuid, answer_uuid):
         IF NOT EXISTS (SELECT 1 FROM concept_answer WHERE concept_id = @q_id AND answer_concept = @a_id) THEN
             INSERT INTO concept_answer (concept_id, answer_concept, creator, date_created, uuid)
             VALUES (@q_id, @a_id, 1, NOW(), UUID());
+        END IF;
+    END IF;
+    """
+    return sql
+
+def add_concept_set_sql(set_uuid, member_uuid, sort_weight=1.0):
+    sql = f"""
+    SET @set_id = (SELECT concept_id FROM concept WHERE uuid = '{set_uuid}');
+    SET @member_id = (SELECT concept_id FROM concept WHERE uuid = '{member_uuid}');
+    IF @set_id IS NOT NULL AND @member_id IS NOT NULL THEN
+        IF NOT EXISTS (SELECT 1 FROM concept_set WHERE concept_set = @set_id AND concept_id = @member_id) THEN
+            INSERT INTO concept_set (concept_id, concept_set, sort_weight, creator, date_created, uuid)
+            VALUES (@member_id, @set_id, {sort_weight}, 1, NOW(), UUID());
         END IF;
     END IF;
     """
@@ -796,6 +809,16 @@ for u, name in sperm_retrieval_procedure_additions:
 full_script.append(add_concept_sql("c0010002-0000-0000-0000-000000001167", "IVF + ICSI", datatype_id=4, class_id=11))
 full_script.append(add_concept_sql("c0010002-0000-0000-0000-000000001168", "Done", datatype_id=4, class_id=11))
 
+# Monitoring Sheet - Input 3 Drug Answers (1169-1172)
+monitoring_sheet_drug_answers = [
+    ("c0010002-0000-0000-0000-000000001169", "Lupride"),
+    ("c0010002-0000-0000-0000-000000001170", "Gonal F"),
+    ("c0010002-0000-0000-0000-000000001171", "HMG"),
+    ("c0010002-0000-0000-0000-000000001172", "Cetrotide"),
+]
+for u, name in monitoring_sheet_drug_answers:
+    full_script.append(add_concept_sql(u, name, datatype_id=4, class_id=11))
+
 
 
 # 2. Question concepts
@@ -1272,6 +1295,14 @@ full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000319", "Moni
 full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000320", "Monitoring Sheet Agonist/Antagonist", datatype_id=2, class_id=7))
 full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000321", "Monitoring Sheet Consent", datatype_id=2, class_id=7))
 full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000322", "Monitoring Sheet PAC Date", datatype_id=6, class_id=7))
+
+# Monitoring Sheet - Input 3 Concepts (0323-0326)
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000323", "Monitoring Sheet Drug Entry Group", datatype_id=4, class_id=10, is_set=1))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000324", "Monitoring Sheet Drug Medication", datatype_id=2, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000325", "Monitoring Sheet Drug Date (DT)", datatype_id=6, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000326", "Monitoring Sheet Drug Day", datatype_id=1, class_id=7, is_numeric=True, units="day", allow_decimal=0, low_abs=1, hi_abs=15))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000327", "Monitoring Sheet Drug Dosage", datatype_id=1, class_id=7, is_numeric=True, units=None, allow_decimal=1, low_abs=0, hi_abs=50000))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000328", "Monitoring Sheet Day", datatype_id=2, class_id=7))
 
 
 
@@ -1989,6 +2020,19 @@ for ans_uuid in [
     "1118AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",  # Not done
 ]:
     full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000321", ans_uuid))
+
+# Monitoring Sheet - Input 3: Medication (0324) & Concept Set (0323)
+for ans_uuid, _ in monitoring_sheet_drug_answers:
+    full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000324", ans_uuid))
+
+full_script.append(add_concept_set_sql("c0010001-0000-0000-0000-000000000323", "c0010001-0000-0000-0000-000000000324", 1.0))
+full_script.append(add_concept_set_sql("c0010001-0000-0000-0000-000000000323", "c0010001-0000-0000-0000-000000000327", 2.0))
+full_script.append(add_concept_set_sql("c0010001-0000-0000-0000-000000000323", "c0010001-0000-0000-0000-000000000325", 3.0))
+full_script.append(add_concept_set_sql("c0010001-0000-0000-0000-000000000323", "c0010001-0000-0000-0000-000000000326", 4.0))
+
+# Monitoring Sheet - Input 3: Coded Day (0328 -> Day 1 to Day 15: 1029-1043)
+for ans_uuid, _ in cetrotide_start_day_answers[:15]:
+    full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000328", ans_uuid))
 
 
 
