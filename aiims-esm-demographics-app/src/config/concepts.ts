@@ -440,6 +440,13 @@ export const CONCEPTS = {
   semenSampleType: 'c0010001-0000-0000-0000-000000000311',
   tese: 'c0010002-0000-0000-0000-000000001165',
   microTese: 'c0010002-0000-0000-0000-000000001166',
+
+  // Monitoring Sheet - Input 1
+  monitoringSheetDate: 'c0010001-0000-0000-0000-000000000312',
+  monitoringSheetAttempt: 'c0010001-0000-0000-0000-000000000313',
+  monitoringSheetFactor: 'c0010001-0000-0000-0000-000000000314',
+  monitoringSheetIvfIcsi: 'c0010001-0000-0000-0000-000000000315',
+  ivfPlusIcsi: 'c0010002-0000-0000-0000-000000001167',
 };
 
 

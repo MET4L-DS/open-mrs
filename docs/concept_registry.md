@@ -265,6 +265,10 @@ To maintain agility and avoid blocking clinical deployment pending terminology l
 | `c0010001-0000-0000-0000-000000000309` | Haematosalpinx Finding | Coded | Finding | Local / TVS | — | — | Active | Form 13: Right/Left/Bilateral/Absent |
 | `c0010001-0000-0000-0000-000000000310` | Haematosalpinx Dimensions | Text | Finding | Local / TVS | — | — | Active | Form 13: Dimensions |
 | `c0010001-0000-0000-0000-000000000311` | Semen Sample Type | Coded | Finding | Local / Insemination | — | — | Active | Form 21: Frozen, Donor Semen, Husband Semen |
+| `c0010001-0000-0000-0000-000000000312` | Monitoring Sheet Date | Date | Question | Local / Monitoring Sheet | — | — | Active | Form 36: Monitoring Sheet - Input 1 Date |
+| `c0010001-0000-0000-0000-000000000313` | Monitoring Sheet Attempt | Text | Question | Local / Monitoring Sheet | — | — | Active | Form 36: Cycle / Attempt number (free text) |
+| `c0010001-0000-0000-0000-000000000314` | Monitoring Sheet Factor | Text | Question | Local / Monitoring Sheet | — | — | Active | Form 36: Infertility factor (free text) |
+| `c0010001-0000-0000-0000-000000000315` | Monitoring Sheet IVF/ICSI | Coded | Question | Local / Monitoring Sheet | — | — | Active | Form 36: IVF, ICSI, or IVF + ICSI |
 
 ---
 
@@ -521,6 +525,11 @@ To maintain agility and avoid blocking clinical deployment pending terminology l
 | `c0010002-0000-0000-0000-000000001133` | Endometrial Injury (Endo Injury) | Local / ART | — | — | Active |
 | `c0010002-0000-0000-0000-000000001134` | Granulocyte Colony Stimulating Factor (G-CSF) | SNOMED CT | `386927008` | Yes | Active |
 | `c0010002-0000-0000-0000-000000001135` | Embryo Glue | Local / ART | — | — | Active |
+
+### 2.23 Monitoring Sheet - Input 1 Answer Options (`c0010002-...`)
+| Placeholder UUID | Display Name | Target Standard | Target Code | ATHENA Verified | Status |
+|:---|:---|:---|:---:|:---:|:---:|
+| `c0010002-0000-0000-0000-000000001167` | IVF + ICSI | Local / ART | — | — | Active |
 
 ---
 

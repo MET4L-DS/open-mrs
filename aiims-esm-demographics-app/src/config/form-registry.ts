@@ -89,6 +89,8 @@ import {
   AIIMS_POST_IVF_INVESTIGATION_FORM_NAME,
     AIIMS_EXAMINATION_INFANT_FORM_UUID,
   AIIMS_EXAMINATION_INFANT_FORM_NAME,
+    AIIMS_MONITORING_SHEET_INPUT_1_FORM_UUID,
+  AIIMS_MONITORING_SHEET_INPUT_1_FORM_NAME,
   // @create-form:imports-end
 } from './form-uuids';
 
@@ -479,6 +481,17 @@ export const FORM_REGISTRY: FormRegistryEntry[] = [
     title: 'Examination Infant',
     slot: 'aiims-examination-infant-dashboard-slot',
     icon: PedestrianChild,
+    order: 1,
+  },
+    {
+    key: 'monitoring-sheet-input-1',
+    uuid: AIIMS_MONITORING_SHEET_INPUT_1_FORM_UUID,
+    name: AIIMS_MONITORING_SHEET_INPUT_1_FORM_NAME,
+    path: 'aiims-monitoring-sheet-input-1',
+    titleKey: 'aiimsMonitoringSheetInput1Title',
+    title: 'Monitoring Sheet - Input 1',
+    slot: 'aiims-monitoring-sheet-input-1-dashboard-slot',
+    icon: ReportData,
     order: 1,
   },
   // @create-form:registry-end

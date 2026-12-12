@@ -755,5 +755,18 @@
   "noEmbryosCleavageDetailsBody": "Cleavage progression across Days 2, 3, and 5 and cleavage rate have not been recorded for this patient yet.",
   "noEmbryosCleavageDetailsRecorded": "No Embryos Cleavage Details Recorded Yet",
   "recordEmbryosCleavageDetails": "Record Embryos Cleavage Details",
-  "updateEmbryosCleavageDetails": "Update Embryos Cleavage Details"
+  "updateEmbryosCleavageDetails": "Update Embryos Cleavage Details",
+  "aiimsMonitoringSheetInput1Title": "Monitoring Sheet - Input 1",
+  "monitoringSheetInput1Details": "Monitoring Sheet - Input 1 Details",
+  "loadingMonitoringSheetInput1": "Loading Monitoring Sheet - Input 1...",
+  "noRecordedMonitoringSheetInput1Encounter": "No AIIMS Visit: Monitoring Sheet - Input 1 encounter recorded yet",
+  "noMonitoringSheetInput1Body": "No clinical intake details have been submitted for this patient yet.",
+  "noMonitoringSheetInput1Recorded": "No Monitoring Sheet - Input 1 recorded",
+  "recordMonitoringSheetInput1": "Record Monitoring Sheet - Input 1",
+  "updateMonitoringSheetInput1": "Update Monitoring Sheet - Input 1",
+  "ivfNumber": "IVF No.",
+  "monitoringSheetAttempt": "Attempt",
+  "monitoringSheetDate": "Date",
+  "monitoringSheetFactor": "Factor",
+  "monitoringSheetIvfIcsi": "IVF/ICSI"
 }

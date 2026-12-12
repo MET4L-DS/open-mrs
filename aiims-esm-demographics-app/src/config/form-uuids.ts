@@ -138,4 +138,8 @@ export const AIIMS_POST_IVF_INVESTIGATION_FORM_NAME = 'AIIMS Visit: Post-InVitro
 export const AIIMS_EXAMINATION_INFANT_FORM_UUID = '1eec08ba-b346-4f61-9f17-95e65f2e6c87';
 export const AIIMS_EXAMINATION_INFANT_FORM_NAME = 'AIIMS Visit: Examination Infant';
 
+// Form UUID for AIIMS Visit: Monitoring Sheet - Input 1
+export const AIIMS_MONITORING_SHEET_INPUT_1_FORM_UUID = '37e59734-e4ff-4fc9-b69c-5d9c79239096';
+export const AIIMS_MONITORING_SHEET_INPUT_1_FORM_NAME = 'AIIMS Visit: Monitoring Sheet - Input 1';
+
 // @create-form:uuids-end

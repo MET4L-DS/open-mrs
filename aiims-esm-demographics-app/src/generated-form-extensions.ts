@@ -69,6 +69,7 @@ export const FORM_MODULES: Record<string, DashboardLoader> = {
   'add-procedure-art': () => import('./add-procedure-art/add-procedure-art-dashboard.component'),
   'post-ivf-investigation': () => import('./post-ivf-investigation/post-ivf-investigation-dashboard.component'),
   'examination-infant': () => import('./examination-infant/examination-infant-dashboard.component'),
+  'monitoring-sheet-input-1': () => import('./monitoring-sheet-input-1/monitoring-sheet-input-1-dashboard.component'),
 };
 
 // Generate Single-SPA extension lifecycles
@@ -173,6 +174,8 @@ export const {
   aiimsPostIvfInvestigationDashboard,
   aiimsExaminationInfantDashboardLink,
   aiimsExaminationInfantDashboard,
+  aiimsMonitoringSheetInput1DashboardLink,
+  aiimsMonitoringSheetInput1Dashboard,
 } = _extensions;
 
 // Feature module re-exports
@@ -210,3 +213,4 @@ export * from './fresh-et-details';
 export * from './add-procedure-art';
 export * from './post-ivf-investigation';
 export * from './examination-infant';
+export * from './monitoring-sheet-input-1';

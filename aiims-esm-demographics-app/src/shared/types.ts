@@ -66,9 +66,23 @@ export interface PersonAttribute {
   value?: string | number | null;
 }
 
+export interface PatientIdentifier {
+  id?: string;
+  system?: string;
+  value?: string;
+  type?: {
+    text?: string;
+    coding?: Array<{
+      code?: string;
+      display?: string;
+    }>;
+  };
+}
+
 export interface PatientResource {
   id?: string;
   birthDate?: string;
+  identifier?: PatientIdentifier[];
   person?: {
     age?: number | string | null;
     attributes?: PersonAttribute[];

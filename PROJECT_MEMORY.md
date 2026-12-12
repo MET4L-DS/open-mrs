@@ -8,7 +8,7 @@ This file serves as the persistent project-level memory and source of truth acro
 
 - **Objective**: Develop and maintain clinical intake and specialty encounter microfrontends for AIIMS on OpenMRS 3.x (O3).
 - **Core Frontend Module**: `@aiims/esm-demographics-app` (located in `./aiims-esm-demographics-app`).
-- **Goal**: Scalable, configuration-driven architecture supporting 35 clinical forms with zero boilerplate for new dashboards and extension points.
+- **Goal**: Scalable, configuration-driven architecture supporting 36 clinical forms with zero boilerplate for new dashboards and extension points.
 
 ---
 
@@ -110,6 +110,7 @@ This file serves as the persistent project-level memory and source of truth acro
   - Form 32 (`add-procedure-art`): `37e59734-dac9-4332-ba27-f1053d189094` (`AIIMS Visit: Additional Procedures in Assisted Reproductive Technology`)
   - Form 33 (`post-ivf-investigation`): `639def6a-b768-4db5-a0b3-548452b0b8ed` (`AIIMS Visit: Post-InVitro Fertilisation Investigation`)
   - Form 34 (`examination-infant`): `1eec08ba-b346-4f61-9f17-95e65f2e6c87` (`AIIMS Visit: Examination Infant`)
+  - Form 36 (`monitoring-sheet-input-1`): `37e59734-e4ff-4fc9-b69c-5d9c79239096` (`AIIMS Visit: Monitoring Sheet - Input 1`)
   - Consolidated Dashboard (`ivf-summary`): `aiims-ivf-summary` (Order 0 anchor in patient-chart-dashboard-slot, single unified encounter view across all 34 forms)
 
 
@@ -457,6 +458,10 @@ Follow this 6-stage lifecycle to add new clinical forms without errors:
 35. **Form 35: AIIMS Visit: Embryos Cleavage Details** (`37e59734-e4ff-4fc9-b69c-5d9c79239095`)
     - Path: `aiims-embryos-cleavage-details`
     - Serial embryology cleavage progression: Day 2 cleaved embryos, cleavage rate (%), Day 3 cleaved embryos, and Day 5 cleaved blastocyst count.
+36. **Form 36: AIIMS Visit: Monitoring Sheet - Input 1** (`37e59734-e4ff-4fc9-b69c-5d9c79239096`)
+    - Path: `aiims-monitoring-sheet-input-1`
+    - Read-only patient chart header context (`Name`, `Age`, `IVF No.`) paired with encounter inputs: `Date` (`c0010001-...-0312`), free-text `Attempt` (`c0010001-...-0313`), free-text `Factor` (`c0010001-...-0314`), and single-select `IVF/ICSI` (`c0010001-...-0315` with IVF, ICSI, IVF + ICSI).
+    - 2-column Carbon `ObservationCard` display with `ReportData` icon and `formatDate` localization.
 
 ---
 
@@ -497,6 +502,7 @@ Follow this 6-stage lifecycle to add new clinical forms without errors:
 - [x] Register Form 33: Post-InVitro Fertilisation Investigation (`post-ivf-investigation`).
 - [x] Register Form 34: Examination Infant (`examination-infant`).
 - [x] Register Form 35: Embryos Cleavage Details (`embryos-cleavage-details`).
+- [x] Register Form 36: Monitoring Sheet - Input 1 (`monitoring-sheet-input-1`).
 - [x] Implement Consolidated IVF Summary Dashboard (`aiims-ivf-summary`) with full 6-domain clinical enrichment.
 - [x] Realign Form 13 (TVS Ultrasound 55 fields + 11 conditional groups) & Form 15 (focused Hysteroscopy & Operative scope).
 - [x] Integrate Hysteroscopy Findings, Dimensions, and Operative Hysteroscopy into Form 9 (Previous Surgery) with Option B dual-card dashboard and cross-form IVF Summary support.

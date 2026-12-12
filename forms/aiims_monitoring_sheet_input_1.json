@@ -1,0 +1,78 @@
+{
+  "name": "AIIMS Visit: Monitoring Sheet - Input 1",
+  "description": "AIIMS Department of Reproductive Medicine & IVF - Monitoring Sheet Input 1",
+  "version": "1.0",
+  "published": true,
+  "retired": false,
+  "encounter": "Consultation",
+  "processor": "EncounterFormProcessor",
+  "referencedForms": [],
+  "pages": [
+    {
+      "label": "Monitoring Sheet - Input 1",
+      "sections": [
+        {
+          "label": "Monitoring Sheet - Input 1",
+          "isExpanded": true,
+          "questions": [
+            {
+              "label": "Date",
+              "type": "obs",
+              "id": "monitoring_sheet_date",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "date",
+                "concept": "c0010001-0000-0000-0000-000000000312"
+              }
+            },
+            {
+              "label": "Attempt",
+              "type": "obs",
+              "id": "monitoring_sheet_attempt",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "text",
+                "concept": "c0010001-0000-0000-0000-000000000313"
+              }
+            },
+            {
+              "label": "Factor",
+              "type": "obs",
+              "id": "monitoring_sheet_factor",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "text",
+                "concept": "c0010001-0000-0000-0000-000000000314"
+              }
+            },
+            {
+              "label": "IVF/ICSI",
+              "type": "obs",
+              "id": "monitoring_sheet_ivf_icsi",
+              "required": "false",
+              "questionOptions": {
+                "rendering": "select",
+                "concept": "c0010001-0000-0000-0000-000000000315",
+                "answers": [
+                  {
+                    "concept": "c0010002-0000-0000-0000-000000001007",
+                    "label": "In vitro Fertilisation (IVF)"
+                  },
+                  {
+                    "concept": "c0010002-0000-0000-0000-000000001009",
+                    "label": "IntraCytoplasmic Sperm Injection (ICSI)"
+                  },
+                  {
+                    "concept": "c0010002-0000-0000-0000-000000001167",
+                    "label": "IVF + ICSI"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

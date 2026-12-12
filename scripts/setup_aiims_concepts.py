@@ -662,6 +662,13 @@ sperm_retrieval_procedure_additions = [
     ("c0010002-0000-0000-0000-000000001166", "Micro TESE (Microsurgical Testicular Sperm Extraction)"),
 ]
 
+# Monitoring Sheet - Input 1 Answers
+monitoring_sheet_ivf_icsi_answers = [
+    ("c0010002-0000-0000-0000-000000001007", "In vitro Fertilisation (IVF)"),
+    ("c0010002-0000-0000-0000-000000001009", "IntraCytoplasmic Sperm Injection (ICSI)"),
+    ("c0010002-0000-0000-0000-000000001167", "IVF + ICSI"),
+]
+
 
 
 
@@ -785,6 +792,8 @@ for u, name in haematosalpinx_answers:
 
 for u, name in sperm_retrieval_procedure_additions:
     full_script.append(add_concept_sql(u, name, datatype_id=4, class_id=11))
+
+full_script.append(add_concept_sql("c0010002-0000-0000-0000-000000001167", "IVF + ICSI", datatype_id=4, class_id=11))
 
 
 
@@ -1247,6 +1256,12 @@ full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000310", "Haem
 
 # Form 21: Lab Procedure of Insemination Additions (0311)
 full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000311", "Semen Sample Type", datatype_id=2, class_id=7))
+
+# Monitoring Sheet - Input 1 Concepts (0312-0315)
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000312", "Monitoring Sheet Date", datatype_id=6, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000313", "Monitoring Sheet Attempt", datatype_id=3, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000314", "Monitoring Sheet Factor", datatype_id=3, class_id=7))
+full_script.append(add_concept_sql("c0010001-0000-0000-0000-000000000315", "Monitoring Sheet IVF/ICSI", datatype_id=2, class_id=7))
 
 
 
@@ -1937,6 +1952,10 @@ full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000306", "1066A
 for ans_uuid, _ in haematosalpinx_answers:
     full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000309", ans_uuid))
 full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000309", "163747AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"))  # Absent
+
+# Monitoring Sheet - Input 1: IVF/ICSI (0315)
+for ans_uuid, _ in monitoring_sheet_ivf_icsi_answers:
+    full_script.append(add_answer_sql("c0010001-0000-0000-0000-000000000315", ans_uuid))
 
 
 

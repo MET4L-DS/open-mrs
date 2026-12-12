@@ -728,6 +728,26 @@
       "slot": "aiims-examination-infant-dashboard-slot",
       "online": true,
       "offline": true
+    },
+    {
+      "name": "aiims-monitoring-sheet-input-1-dashboard-link",
+      "component": "aiimsMonitoringSheetInput1DashboardLink",
+      "slot": "patient-chart-dashboard-slot",
+      "order": 1,
+      "meta": {
+        "slot": "aiims-monitoring-sheet-input-1-dashboard-slot",
+        "path": "aiims-monitoring-sheet-input-1",
+        "title": "Monitoring Sheet - Input 1"
+      },
+      "online": true,
+      "offline": true
+    },
+    {
+      "name": "aiims-monitoring-sheet-input-1-dashboard",
+      "component": "aiimsMonitoringSheetInput1Dashboard",
+      "slot": "aiims-monitoring-sheet-input-1-dashboard-slot",
+      "online": true,
+      "offline": true
     }
   ]
 }
