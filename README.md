@@ -4,6 +4,39 @@ This repository is configured for OpenMRS development using the **OpenMRS 3.x Re
 
 ---
 
+## Prerequisites
+
+- **Docker Desktop** (running)
+- **Node.js** (v18+ recommended) and **npm**
+- **Python** (3.10+ recommended) and **pip**
+
+---
+
+## Setup Instructions
+
+1. **Install Python dependencies** (for `scripts/`):
+   ```powershell
+   pip install -r requirements.txt
+   ```
+
+2. **Install Frontend dependencies** (`@aiims/esm-demographics-app`):
+   ```powershell
+   cd aiims-esm-demographics-app
+   npm install
+   cd ..
+   ```
+
+3. **Bootstrap the environment** (starts Docker, registers concepts, publishes forms, and deploys the frontend):
+   ```powershell
+   .\openmrs.ps1 setup
+   ```
+   Or run the deployment pipeline:
+   ```powershell
+   npm run deploy:local
+   ```
+
+---
+
 ## Quick Start
 
 A helper script [`openmrs.ps1`](./openmrs.ps1) is provided for convenience.
